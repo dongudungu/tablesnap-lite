@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TableSnap Lite — demo table</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 860px; margin: 40px auto; padding: 0 18px; color: #1a2430; }
+  h1 { font-size: 1.5rem; }
+  p { color: #4b5a68; line-height: 1.5; }
+  code { background: #f2efea; padding: 1px 5px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { border: 1px solid #e3ded5; padding: 7px 9px; text-align: left; }
+  th { background: #f2efea; }
+  td:last-child { text-align: right; }
+</style>
+</head>
+<body>
+<h1>TableSnap Lite — demo table</h1>
+<p>Open this file, then run <code>TableSnapLite.run()</code> (bookmarklet or DevTools console) to download the table below as <code>tablesnap.csv</code>. Expected: 9 data rows × 6 columns, with <code>Quarter / Q1</code> … <code>Quarter / Q4</code> headers.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Line item</th>
+      <th colspan="4">Quarter</th>
+      <th rowspan="2">FY 2025</th>
+    </tr>
+    <tr><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Revenue</td><td>$128,400</td><td>$133,900</td><td>$137,600</td><td>$142,000</td><td>$541,900</td></tr>
+    <tr><td>Cost of goods sold</td><td>$76,900</td><td>$79,600</td><td>$81,200</td><td>$83,100</td><td>$320,800</td></tr>
+    <tr><td>Gross profit</td><td>$51,500</td><td>$54,300</td><td>$56,400</td><td>$58,900</td><td>$221,100</td></tr>
+    <tr><td>Operating expenses</td><td>$33,800</td><td>$34,700</td><td>$35,500</td><td>$36,200</td><td>$140,200</td></tr>
+    <tr><td>Operating income</td><td>$17,700</td><td>$19,600</td><td>$20,900</td><td>$22,700</td><td>$80,900</td></tr>
+    <tr><td>Interest expense</td><td>$1,500</td><td>$1,500</td><td>$1,500</td><td>$1,500</td><td>$6,000</td></tr>
+    <tr><td>Income before tax</td><td>$16,200</td><td>$18,100</td><td>$19,400</td><td>$21,200</td><td>$74,900</td></tr>
+    <tr><td>Income tax</td><td>$3,800</td><td>$4,300</td><td>$4,600</td><td>$5,000</td><td>$17,700</td></tr>
+    <tr><td>Net income</td><td>$12,400</td><td>$13,800</td><td>$14,800</td><td>$16,200</td><td>$57,200</td></tr>
+  </tbody>
+</table>
+</body>
+</html>
